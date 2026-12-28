@@ -1,0 +1,9 @@
+id = WinDic
+name = 윈딕
+repo = chokr0078/windic
+date = 2026-12-28
+built = WinDic.exe
+file = WinDic.exe
+file = LICENSE.txt
+file = THIRD-PARTY.txt
+file = README.txt 읽어 주세요.md

@@ -1,0 +1,31 @@
+{
+  "identifier": "default",
+  "description": "주 창",
+  "windows": [
+    "main"
+  ],
+  "permissions": [
+    "core:default",
+    "core:window:allow-show",
+    "core:window:allow-set-title",
+    "core:window:allow-set-focus",
+    "allow-start",
+    "allow-dicts",
+    "allow-search",
+    "allow-lookup",
+    "allow-pick",
+    "allow-add",
+    "allow-arrange",
+    "allow-set-theme",
+    "allow-set-zoom",
+    "allow-open-url",
+    "allow-kept",
+    "allow-star",
+    "allow-visit",
+    "allow-forget",
+    "allow-about",
+    "allow-set-daily",
+    "allow-check-update",
+    "allow-update-now"
+  ]
+}

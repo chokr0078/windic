@@ -1,0 +1,19 @@
+[package]
+name = "windic-core"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+description = "MDict(mdx·mdd) 사전을 읽고 찾는 엔진"
+
+[dependencies]
+adler2 = "2"
+encoding_rs = "0.8"
+flate2 = { version = "1", default-features = false, features = ["zlib-rs"] }
+lzokay-native = "0.1"
+memchr = "2"
+memmap2 = "0.9"
+oxideav-speex = "=0.0.10"
+rayon = "1"
+ripemd = "0.1"
+unicode-normalization = "0.1"

@@ -1,0 +1,7 @@
+html { background: #fff; color: #1b1b1b; overflow-x: auto; overflow-y: hidden; height: auto !important; }
+body { margin: 0; padding: 10px 18px 18px; height: auto !important; font: 16px/1.65 "Malgun Gothic", "Segoe UI", "Microsoft YaHei", sans-serif; overflow-wrap: break-word; }
+img { max-width: 100%; }
+.wd-hr { margin: 18px 0; border: 0; border-top: 1px solid #ccc; }
+/* 사전은 흰 바탕에 맞춰 만들어져 있어, 어두운 화면에서는 밝기만 뒤집고 그림은 되돌린다. */
+html.wd-dark { filter: invert(.9) hue-rotate(180deg); }
+html.wd-dark :is(img, video, canvas) { filter: invert(1) hue-rotate(180deg); }
