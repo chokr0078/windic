@@ -47,13 +47,18 @@
 
 ## 백신이 경고할 때
 
-백신에 따라 이 프로그램을 악성이라고 경고하거나 막을 수 있습니다. **잘못된 경고(오탐)입니다.** 바이러스나 정보를 빼내는 기능은 없습니다.
+0.1.0 판의 파일을 여러 백신으로 검사하는 [VirusTotal](https://www.virustotal.com)에 올린 결과입니다(2026년 12월 29일 확인).
 
-- 개인이 만든 새 프로그램이라 받은 사람이 적고, 만든 곳을 증명하는 유료 전자 서명이 없습니다. 백신은 이런 파일을 기계 학습으로 의심하곤 합니다. 경고 이름에 붙는 `!ml`이나 `ml.score`가 짐작했다는 표시입니다.
+`WinDic.exe`는 백신 69곳 가운데 **68곳이 정상으로 판단했고, Trapmine 한 곳만 경고했습니다.**
+
+**이런 경고는 잘못된 것(오탐)입니다.** 바이러스나 정보를 빼내는 기능은 없습니다.
+
+- **Trapmine**의 경고 이름은 `Malicious.high.ml.score`입니다. `ml`은 기계 학습(machine learning)을 뜻합니다. 파일의 특징만 보고 짐작한 결과라는 표시입니다.
+- 개인이 만든 새 프로그램이라 받은 사람이 적고, 만든 곳을 증명하는 유료 전자 서명이 없습니다. 짐작으로 검사하는 백신은 이런 파일을 의심하곤 합니다.
 - 소스 코드를 모두 공개하니 무엇을 하는 프로그램인지 누구나 확인할 수 있습니다.
 - 이 저장소의 Releases 와 연장통에서 받은 파일에만 해당하는 말입니다. 다른 곳에서 받았다면 지우고 다시 받으세요. 백신은 끄지 마세요.
 
-**Antivirus warnings** — Some antivirus software may call this program malicious or block it. **This is a false alarm.** It contains no virus and nothing that steals your information. It is a new program by one person, so few people have downloaded it, and it has no paid digital signature to prove who made it. Antivirus software often suspects such files through machine learning. Names with `!ml` or `ml.score` mean the result is a guess. All of the source code is public, so anyone can check what the program does. This applies only to files from this repository's Releases page or the Yeonjangtong site. Please keep your antivirus on.
+**Antivirus warnings** — Results for version 0.1.0 on [VirusTotal](https://www.virustotal.com), checked on December 29, 2026. `WinDic.exe`: **68 of 69 engines found nothing. Only Trapmine gave a warning.** **Such a warning is a false alarm.** The program contains no virus and nothing that steals your information. **Trapmine** reported `Malicious.high.ml.score`. The `ml` stands for machine learning. It means the result is a guess based on what the file looks like. It is a new program by one person, so few people have downloaded it, and it has no paid digital signature to prove who made it. Engines that rely on guesses often suspect such files. All of the source code is public, so anyone can check what the program does. This applies only to files from this repository's Releases page or the Yeonjangtong site. Please keep your antivirus on.
 
 ## 직접 만들기
 
