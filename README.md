@@ -49,7 +49,7 @@
 
 0.1.0 판의 파일을 여러 백신으로 검사하는 [VirusTotal](https://www.virustotal.com)에 올린 결과입니다(2026년 12월 29일 확인).
 
-`WinDic.exe`는 백신 69곳 가운데 **68곳이 정상으로 판단했고, Trapmine 한 곳만 경고했습니다.**
+`WinDic.exe`는 백신 70곳 가운데 **69곳이 정상으로 판단했고, Trapmine 한 곳만 경고했습니다.**
 
 **이런 경고는 잘못된 것(오탐)입니다.** 바이러스나 정보를 빼내는 기능은 없습니다.
 
@@ -58,7 +58,7 @@
 - 소스 코드를 모두 공개하니 무엇을 하는 프로그램인지 누구나 확인할 수 있습니다.
 - 이 저장소의 Releases 와 연장통에서 받은 파일에만 해당하는 말입니다. 다른 곳에서 받았다면 지우고 다시 받으세요. 백신은 끄지 마세요.
 
-**Antivirus warnings** — Results for version 0.1.0 on [VirusTotal](https://www.virustotal.com), checked on December 29, 2026. `WinDic.exe`: **68 of 69 engines found nothing. Only Trapmine gave a warning.** **Such a warning is a false alarm.** The program contains no virus and nothing that steals your information. **Trapmine** reported `Malicious.high.ml.score`. The `ml` stands for machine learning. It means the result is a guess based on what the file looks like. It is a new program by one person, so few people have downloaded it, and it has no paid digital signature to prove who made it. Engines that rely on guesses often suspect such files. All of the source code is public, so anyone can check what the program does. This applies only to files from this repository's Releases page or the Yeonjangtong site. Please keep your antivirus on.
+**Antivirus warnings** — Results for version 0.1.0 on [VirusTotal](https://www.virustotal.com), checked on December 29, 2026. `WinDic.exe`: **69 of 70 engines found nothing. Only Trapmine gave a warning.** **Such a warning is a false alarm.** The program contains no virus and nothing that steals your information. **Trapmine** reported `Malicious.high.ml.score`. The `ml` stands for machine learning. It means the result is a guess based on what the file looks like. It is a new program by one person, so few people have downloaded it, and it has no paid digital signature to prove who made it. Engines that rely on guesses often suspect such files. All of the source code is public, so anyone can check what the program does. This applies only to files from this repository's Releases page or the Yeonjangtong site. Please keep your antivirus on.
 
 ## 직접 만들기
 
