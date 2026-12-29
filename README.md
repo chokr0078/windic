@@ -13,6 +13,8 @@
 - 설치가 없습니다. 폴더째 USB 에 옮겨도 됩니다.
 - 사전에 든 스크립트가 인터넷에 접속하지 못하게 막습니다. 사전에 든 인터넷 주소는 물어본 뒤에만 브라우저로 엽니다.
 
+쓰다가 마음에 드시면 [깃허브 저장소](https://github.com/chokr0078/windic)에서 스타(Star)를 눌러 주세요.
+
 ## 쓰는 법
 
 `WinDic.exe` 를 실행하고 사전 파일이나 폴더를 창에 끌어다 놓으세요. 그림·소리가 든 `mdd` 파일은 `mdx` 와 같은 폴더에 같은 이름으로 있으면 함께 열립니다(`이름.mdd`·`이름.1.mdd`). 사전은 들어 있지 않습니다.
@@ -76,3 +78,5 @@ MIT. 함께 들어 있는 공개 부품의 라이선스는 `THIRD-PARTY.txt` 에
 ---
 
 **WinDic** is a small, portable MDict (`.mdx`/`.mdd`) dictionary reader for Windows 10 and 11. Drop your dictionaries on the window and search them all at once. Images, sounds (including Speex `.spx`), styles and links work. It has a table of contents for long entries, favorites, history and plain-text copy. It has a dark theme, stays sharp on high-DPI screens, opens dictionaries with over a million entries quickly, keeps dictionary scripts off the network, and asks before opening a web link in your browser. MDict 1.x and 2.x files are supported; 3.x files and dictionaries that need a registration code are not. No dictionaries are included. MIT licensed. Not affiliated with MDict.
+
+If you like it, please give [the GitHub repository](https://github.com/chokr0078/windic) a star.
