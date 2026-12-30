@@ -15,6 +15,12 @@
 
 쓰다가 마음에 드시면 [깃허브 저장소](https://github.com/chokr0078/windic)에서 스타(Star)를 눌러 주세요.
 
+## 받기
+
+[가장 새 버전 받기](https://github.com/chokr0078/windic/releases/latest) · [화면 사진과 자세한 설명](https://tools.chokyoungrae.com/tools/windic/)
+
+**English** — WinDic opens MDict dictionaries (mdx, mdd) and searches many of them at once. [Download](https://github.com/chokr0078/windic/releases/latest) · [Details in English](https://tools.chokyoungrae.com/en/tools/windic/)
+
 ## 쓰는 법
 
 `WinDic.exe` 를 실행하고 사전 파일이나 폴더를 창에 끌어다 놓으세요. 그림·소리가 든 `mdd` 파일은 `mdx` 와 같은 폴더에 같은 이름으로 있으면 함께 열립니다(`이름.mdd`·`이름.1.mdd`). 사전은 들어 있지 않습니다.
@@ -41,7 +47,7 @@
 
 ## 알아 둘 것
 
-- 윈도 10·11 에서 됩니다. 윈도에 들어 있는 WebView2 를 씁니다.
+- 윈도 10·11 용입니다. (실제로 써 본 것은 윈도 11 뿐입니다.) 윈도에 들어 있는 WebView2 를 씁니다.
 - MDict 1.x·2.x 형식을 읽습니다. 3.x 형식과, 등록 번호가 있어야 열리는 사전은 아직 읽지 못합니다.
 - 인터넷에서 그림이나 소리를 받아 오는 사전은 그 부분이 나오지 않습니다.
 - 표를 복사하면 셀 사이가 탭으로 나뉩니다. 비어 있는 셀은 빠집니다.
@@ -58,7 +64,7 @@
 - **Trapmine**의 경고 이름은 `Malicious.high.ml.score`입니다. `ml`은 기계 학습(machine learning)을 뜻합니다. 파일의 특징만 보고 짐작한 결과라는 표시입니다.
 - 개인이 만든 새 프로그램이라 받은 사람이 적고, 만든 곳을 증명하는 유료 전자 서명이 없습니다. 짐작으로 검사하는 백신은 이런 파일을 의심하곤 합니다.
 - 소스 코드를 모두 공개하니 무엇을 하는 프로그램인지 누구나 확인할 수 있습니다.
-- 이 저장소의 Releases 와 연장통(= 툴박스)에서 받은 파일에만 해당하는 말입니다. 다른 곳에서 받았다면 지우고 다시 받으세요. 백신은 끄지 마세요.
+- 이 저장소의 [Releases](https://github.com/chokr0078/windic/releases) 와 [연장통(= 툴박스)](https://tools.chokyoungrae.com/)에서 받은 파일에만 해당하는 말입니다. 다른 곳에서 받았다면 지우고 다시 받으세요. 백신은 끄지 마세요.
 
 **Antivirus warnings** — Results for version 0.1.0 on [VirusTotal](https://www.virustotal.com), checked on December 29, 2026. `WinDic.exe`: **69 of 70 engines found nothing. Only Trapmine gave a warning.** **Such a warning is a false alarm.** The program contains no virus and nothing that steals your information. **Trapmine** reported `Malicious.high.ml.score`. The `ml` stands for machine learning. It means the result is a guess based on what the file looks like. It is a new program by one person, so few people have downloaded it, and it has no paid digital signature to prove who made it. Engines that rely on guesses often suspect such files. All of the source code is public, so anyone can check what the program does. This applies only to files from this repository's Releases page or the Toolbox (= Yeonjangtong) site. Please keep your antivirus on.
 

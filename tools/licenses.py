@@ -1,6 +1,6 @@
 """실행 파일에 들어간 남의 부품(크레이트)의 라이선스 글을 모아 `release/THIRD-PARTY.txt` 를 만든다. 부품을 더하거나 올렸을 때 돌린다.
     python -X utf8 tools/licenses.py            python -X utf8 tools/licenses.py check     지금 부품과 맞는지만 보기
-여러 프로그램이 함께 쓰는 파일이라 `글/app-kit` 에서 고치고 옮긴다.
+여러 프로그램이 함께 쓰는 파일이라 공용 원본에서 고치고 옮긴다.
 """
 import json, pathlib, re, shutil, subprocess, sys
 R = pathlib.Path(__file__).resolve().parent.parent

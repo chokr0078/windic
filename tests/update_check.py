@@ -1,5 +1,5 @@
 """정보 창과 업데이트를 진짜 창으로 검사한다. 받는 곳은 시험 폴더라 인터넷에 나가지 않는다.   python -X utf8 tests/update_check.py <빈 폴더>
-먼저 tools/make_dist.py 를 하고, 서명 열쇠(글/app-key)가 있어야 한다. dist 의 사본으로 하므로 쓰던 프로그램은 바뀌지 않는다."""
+먼저 tools/make_dist.py 를 하고, 서명 열쇠가 있어야 한다. dist 의 사본으로 하므로 쓰던 프로그램은 바뀌지 않는다."""
 import hashlib, pathlib, re, shutil, sys
 R = pathlib.Path(__file__).resolve().parent; sys.path[:0] = [str(R), str(R.parent / 'tools')]
 exec((R / 'app_check.py').read_text('utf-8').split('with sync_playwright()')[0].replace('__file__', repr(str(R / 'app_check.py'))))

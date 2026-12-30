@@ -1,16 +1,16 @@
 """깃허브에 올릴 파일을 `dist/올릴 것` 에 만들고 서명한다. 올리지는 않는다. 먼저 tools/build.py, tools/make_dist.py 를 한다.
     python -X utf8 tools/make_release.py
-여러 프로그램이 함께 쓰는 파일이라 `글/app-kit` 에서 고치고 옮긴다.
+여러 프로그램이 함께 쓰는 파일이라 공용 원본에서 고치고 옮긴다.
 
 여기 있는 파일을 모두 태그 v<버전> 의 릴리스에 올리면 쓰는 사람의 프로그램이 새 버전을 알아본다.
-서명 열쇠는 저장소 밖 `글/app-key/sign.pem` 이다. 잃어버리면 이미 나간 프로그램은 업데이트되지 않는다.
+서명 열쇠는 저장소에 넣지 않는다. 있는 곳은 `git config sign.key <경로>` 로 이 컴퓨터에만 적어 둔다. 잃어버리면 이미 나간 프로그램은 업데이트되지 않는다.
 """
-import hashlib, pathlib, re, zipfile
+import hashlib, pathlib, re, subprocess, zipfile
 from cryptography.hazmat.primitives import hashes, serialization
 from cryptography.hazmat.primitives.asymmetric import ec
 from cryptography.hazmat.primitives.asymmetric.utils import decode_dss_signature
 R = pathlib.Path(__file__).resolve().parent.parent
-KEY = R.parent / 'app-key/sign.pem'
+KEY = pathlib.Path(subprocess.run(['git', 'config', 'sign.key'], cwd=R, capture_output=True, encoding='utf8').stdout.strip() or 'sign.pem')
 _pairs = [tuple(x.strip() for x in l.split('=', 1)) for l in (R / 'release/app.txt').read_text('utf8').splitlines() if '=' in l]
 APP = dict(p for p in _pairs if p[0] != 'file')
 FILES = {(w := v.split(' ', 1))[0]: w[-1].strip() for k, v in _pairs if k == 'file'}      # 올릴 이름: dist 안의 자리

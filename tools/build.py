@@ -1,6 +1,6 @@
 """배포할 실행 파일을 빌드한다. 만든 PC 의 폴더 이름이 실행 파일에 남지 않게 하고, C 런타임을 함께 넣어 다른 PC 에서도 켜지게 한다.
     python -X utf8 tools/build.py
-여러 프로그램이 함께 쓰는 파일이라 `글/app-kit` 에서 고치고 옮긴다.
+여러 프로그램이 함께 쓰는 파일이라 공용 원본에서 고치고 옮긴다.
 """
 import os, pathlib, shutil, subprocess, sys
 R = pathlib.Path(__file__).resolve().parent.parent
